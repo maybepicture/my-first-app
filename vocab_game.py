@@ -50,14 +50,14 @@ def show_result_dialog(ans1, ans2, ans3, ans4, ans5, ans6, ans7, ans8, ans9, ans
 
     u_ans1 = ans1.strip().lower()
     u_ans2 = ans2.strip().lower()
-    u_ans3 = ans2.strip().lower()
-    u_ans4 = ans2.strip().lower()
-    u_ans5 = ans2.strip().lower()
-    u_ans6 = ans2.strip().lower()
-    u_ans7 = ans2.strip().lower()
-    u_ans8 = ans2.strip().lower()
-    u_ans9 = ans2.strip().lower()
-    u_ans10 = ans2.strip().lower()
+    u_ans3 = ans3.strip().lower()
+    u_ans4 = ans4.strip().lower()
+    u_ans5 = ans5.strip().lower()
+    u_ans6 = ans6.strip().lower()
+    u_ans7 = ans7.strip().lower()
+    u_ans8 = ans8.strip().lower()
+    u_ans9 = ans9.strip().lower()
+    u_ans10 = ans10.strip().lower()
     
 
     # ตรวจข้อ 1
@@ -130,7 +130,7 @@ st.button("🎮 เริ่มเล่นเกม", on_click=reset_game)
 
 # 2. แถบแสดงเวลานับถอยหลัง
 if "start" in st.session_state and not st.session_state.get("is_ended", False):
-    time_left = int(60 - (time.time() - st.session_state.start))
+    time_left = int(90 - (time.time() - st.session_state.start))
 
     if time_left > 0:
         st.error(f"⏳ เหลือเวลา: {time_left} วินาที")
@@ -178,7 +178,7 @@ ans9 = st.text_input(
     value=st.session_state.ans9_val,
 )
 ans10 = st.text_input(
-    "ข้อ 10: `b _ l _` give us a light. 💡",
+    "ข้อ 10: `b _ u _` give us a light. 💡",
     value=st.session_state.ans10_val,
 )
 # อัปเดตค่าล่าสุดเข้าตัวแปร
