@@ -9,21 +9,21 @@ if "ans1_val" not in st.session_state:
 if "ans2_val" not in st.session_state:
     st.session_state.ans2_val = ""
 if "ans3_val" not in st.session_state:
-    st.session_state.ans1_val = ""
+    st.session_state.ans3_val = ""
 if "ans4_val" not in st.session_state:
-    st.session_state.ans2_val = ""
+    st.session_state.ans4_val = ""
 if "ans5_val" not in st.session_state:
-    st.session_state.ans1_val = ""
+    st.session_state.ans5_val = ""
 if "ans6_val" not in st.session_state:
-    st.session_state.ans2_val = ""
+    st.session_state.ans6_val = ""
 if "ans7_val" not in st.session_state:
-    st.session_state.ans1_val = ""
+    st.session_state.ans7_val = ""
 if "ans8_val" not in st.session_state:
-    st.session_state.ans2_val = ""
+    st.session_state.ans8_val = ""
 if "ans9_val" not in st.session_state:
-    st.session_state.ans1_val = ""
+    st.session_state.ans9_val = ""
 if "ans10_val" not in st.session_state:
-    st.session_state.ans2_val = ""
+    st.session_state.ans10_val = ""
 # 📌 ฟังก์ชันเคลียร์ค่าเมื่อกดปุ่มเริ่มใหม่
 def reset_game():
     st.session_state.ans1_val = ""  # เคลียร์ค่าช่องข้อ 1
